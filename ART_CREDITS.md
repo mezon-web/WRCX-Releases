@@ -18,5 +18,5 @@ The five original scores for the paddock, three stages and results screen are co
 
 Japanese co-driver calls use HTS Voice “Mei”, released by the MMDAgent Project Team. Copyright © 2009–2013 Nagoya Institute of Technology, Department of Computer Science. The short original calls were synthesized, trimmed and radio-filtered for WRCX. The resulting voice clips are provided under [Creative Commons Attribution 3.0](https://creativecommons.org/licenses/by/3.0/). The original notice is supplied in `Mei-VOICE-LICENSE.txt`.
 
-Unity runtime and bundled third-party components retain their respective notices. See the player data and Mono distribution.
+Unity Player, IL2CPP and the bundled third-party components retain their respective notices.
 
