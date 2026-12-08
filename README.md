@@ -22,6 +22,12 @@
 
 平地の路肩は林床や草地へ緩やかにつながります。新レイアウトのベストと区間タイムは初走行から計測します。v0.1.0の記録と操作設定はセーブ内に保管されます。
 
+## 走行画面
+
+| 白夜の湖畔 | 雨上がりの杉峠 | 残雪のコル |
+| --- | --- | --- |
+| [![湖畔のグラベルを走るVesper R4](images/v0.2.4/valkama-lakes.jpg)](images/v0.2.4/valkama-lakes.jpg) | [![杉峠のウェット舗装を走るVesper R4](images/v0.2.4/mizunose-pass.jpg)](images/v0.2.4/mizunose-pass.jpg) | [![コルの山道を走るVesper R4](images/v0.2.4/col-des-aiguilles.jpg)](images/v0.2.4/col-des-aiguilles.jpg) |
+
 ## 操作
 
 | 操作 | ゲームパッド | キーボード |
