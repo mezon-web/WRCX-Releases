@@ -1,8 +1,8 @@
 # WRCX
 
-白夜の湖畔、雨上がりの杉峠、残雪のアルプス。四輪駆動のラリーカー **Vesper R4** で、路面の違う3本のスペシャルステージに挑む、日本語のWindows用タイムアタックです。
+白夜の湖畔、雨上がりの杉峠、残雪のアルプス。四輪駆動のラリーカー **Vesper R4** で、路面の違う3本のスペシャルステージに挑む、日本語のWindows用ラリーゲームです。ラリークロスでは4台で3周の順位を競えます。
 
-**[Windows x64版をダウンロード（v0.2.5・7z）](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.5/WRCX-0.2.5-Windows-x64.7z)** · [SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.5/WRCX-0.2.5-Windows-x64.7z.sha256) · [更新履歴](https://github.com/mezon-web/WRCX-Releases/releases)
+**[Windows x64版をダウンロード（v0.2.6・7z）](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.6/WRCX-0.2.6-Windows-x64.7z)** · [SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.6/WRCX-0.2.6-Windows-x64.7z.sha256) · [更新履歴](https://github.com/mezon-web/WRCX-Releases/releases)
 
 ![白夜の湖畔のスタート地点に並ぶVesper R4](images/vesper-r4.webp)
 
