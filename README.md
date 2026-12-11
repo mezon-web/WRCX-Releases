@@ -1,10 +1,12 @@
 # WRCX
 
-白夜の湖畔、雨上がりの杉峠、残雪のアルプス。四輪駆動のラリーカー **Vesper R4** で、路面の違う3本のスペシャルステージに挑む、日本語のWindows用ラリーゲームです。ラリークロスでは4台で3周の順位を競えます。
+開発・発行　Mezon-R　｜　© 2026 Mezon-R
 
-**[Windows x64版をダウンロード（v0.2.6・7z）](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.6/WRCX-0.2.6-Windows-x64.7z)** · [SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.6/WRCX-0.2.6-Windows-x64.7z.sha256) · [更新履歴](https://github.com/mezon-web/WRCX-Releases/releases)
+白夜の湖畔、雨上がりの杉峠、残雪のアルプス。四輪駆動のラリーカー **Vesper R4** で、路面の違う3本のスペシャルステージに挑む、日本語のWindows用ラリーゲームです。ラリークロスではフィンランドと日本の2会場で、4台が3周の順位を競います。
 
-![白夜の湖畔のスタート地点に並ぶVesper R4](images/vesper-r4.webp)
+**[Windows x64版をダウンロード（v0.2.7・7z）](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.7/WRCX-0.2.7-Windows-x64.7z)** · [SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.7/WRCX-0.2.7-Windows-x64.7z.sha256) · [更新履歴](https://github.com/mezon-web/WRCX-Releases/releases)
+
+![ミズノセでスタート直後に並ぶ4台のVesper R4](images/v0.2.7/mizunose-rx.jpg)
 
 ## 出走
 
@@ -22,7 +24,17 @@
 
 平地の路肩は林床や草地へ緩やかにつながります。新レイアウトのベストと区間タイムは初走行から計測します。v0.1.0の記録と操作設定はセーブ内に保管されます。
 
+## ラリークロスとリプレイ
+
+ステージ選択で最初のコースから左に1回で **RX2 ミズノセ**、2回で **RX1 ヴァルカマ** を選べます。ミズノセでは採石場を駆け上がり、高速の舗装路から下りのグラベルへ。赤い斜線が3本から1本に減る看板がブレーキの目印です。ライバルの強さは「標準」「上級」「最強」の3段階で、初期設定は「上級」です。
+
+全5コースで、ポーズメニューまたは結果画面の「リプレイを見る」から走りを振り返れます。ポーズ中は直近15秒、結果画面ではスタートから再生します。Cキーでカメラを切り替え、Hキーで速度やペダル操作を確認できます。RXではQ / Eキーでライバルにも注目できます。
+
+![白夜の湖畔のリプレイで速度とステアリング、ペダル操作を確認](images/v0.2.7/telemetry.jpg)
+
 ## 走行画面
+
+以下の3枚はv0.2.4の通常ラリーステージです。
 
 | 白夜の湖畔 | 雨上がりの杉峠 | 残雪のコル |
 | --- | --- | --- |
@@ -43,6 +55,10 @@
 
 設定でBGM・効果音の音量と日本語ペースノートのオン・オフを変更できます。各ステージの自己ベストと設定は自動で保存されます。
 
+画質の初期設定は「自動」です。60fpsを目安に3D映像の描画倍率や影を調整します。手動設定は通常ラリーとラリークロスで別々に選べます。
+
 ## クレジット
 
-車両、コース、音楽は本作のオリジナルです。風景素材と日本語ナビの出典・ライセンスは同梱の [ART_CREDITS.md](ART_CREDITS.md) と [Mei-VOICE-LICENSE.txt](Mei-VOICE-LICENSE.txt) を参照してください。
+Created by Mezon-R
+
+車両、コース、音楽は本作のオリジナルです。風景素材、エンジン用の録音、日本語ナビの出典・ライセンスは同梱の [ART_CREDITS.md](ART_CREDITS.md) と [Mei-VOICE-LICENSE.txt](Mei-VOICE-LICENSE.txt) を参照してください。
