@@ -4,9 +4,9 @@
 
 四輪駆動の **Vesper R4** で全5コースに挑む、Windows用ラリーゲームです。日本語のナビを頼りに自己ベストを狙う3本のステージと、4台で競り合う2会場のラリークロスを収録しています。
 
-**[Windows x64版をダウンロード](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.9/WildRallyR-0.2.9-Windows-x64.7z)**　[遊び方](#遊び方)<br>v0.2.9 · 7z · 約148 MiB · [更新履歴](https://github.com/mezon-web/WRCX-Releases/releases) · [SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.9/WildRallyR-0.2.9-Windows-x64.7z.sha256)
+**[Windows x64版をダウンロード](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.10/WildRallyR-0.2.10-Windows-x64.7z)**　[遊び方](#遊び方)<br>v0.2.10 · 7z · 約148 MiB · [更新履歴](https://github.com/mezon-web/WRCX-Releases/releases) · [SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.10/WildRallyR-0.2.10-Windows-x64.7z.sha256)
 
-[![林道を駆ける27号車とWild Rally Rのタイトルロゴ](images/v0.2.9/title.jpg)](images/v0.2.9/title.jpg)
+[![林道を駆ける27号車とWild Rally Rのタイトルロゴ](images/v0.2.10/title.jpg)](images/v0.2.10/title.jpg)
 
 タイトル画面では、全5コースを走る27号車を中継カメラが追いかけます。写真を選ぶと拡大できます。
 
@@ -84,7 +84,9 @@
 
 ## 遊び方
 
-1. ダウンロードした7zを [7-Zip](https://www.7-zip.org/) などで新しいフォルダーに展開し、中にある `WildRallyR.exe` を起動します。
+**セーブの引き継ぎ**　ポータブル版からの更新や別のPCへの移行では、ゲームを閉じて、初回起動前に `Settings` フォルダーを新しい `WildRallyR.exe` の隣にコピーしてください。v0.2.9以前から同じWindowsユーザーで更新する場合は自動で引き継げます。
+
+1. ダウンロードした7zを [7-Zip](https://www.7-zip.org/) などで書き込み可能な場所に展開し、フォルダー内の `WildRallyR.exe` を起動します。
 2. タイトルで **A / Enter** を押し、十字キーまたは矢印キーでイベントを選びます。最初の「白夜の湖畔」から左に1回でRX2、2回でRX1です。
 3. もう一度 **A / Enter** を押して出走します。ゴール後は道なりに減速してください。停車すると結果が表示されます。
 
@@ -161,7 +163,7 @@
 
 - BGMと効果音の音量、日本語ペースノート音声のオン・オフを変更できます。
 - 走行ログの自動保存は初期設定でオフです。オンにすると最大5ファイル、合計30 MBまで保存します。オフでもリワインドとリプレイを使えます。
-- 設定と自己ベストは自動保存されます。[v0.2.9](https://github.com/mezon-web/WRCX-Releases/releases/tag/v0.2.9) からゲーム名が「Wild Rally R」に変わりました。旧版のセーブデータもそのまま使えます。
+- [v0.2.10](https://github.com/mezon-web/WRCX-Releases/releases/tag/v0.2.10) から、設定・自己ベスト・自動画質の履歴は `Settings` 内のJSONファイルに保存します。同じゲームフォルダーを使う人とはセーブを共有します。
 
 </details>
 
