@@ -4,9 +4,11 @@
 
 白夜の湖畔、雨上がりの杉峠、残雪のアルプス。四輪駆動のラリーカー **Vesper R4** で、路面の違う3本のスペシャルステージに挑む、日本語のWindows用ラリーゲームです。ラリークロスではフィンランドと日本の2会場で、4台が3周の順位を競います。
 
-**[Windows x64版をダウンロード（v0.2.7・7z）](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.7/WRCX-0.2.7-Windows-x64.7z)** · [SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.7/WRCX-0.2.7-Windows-x64.7z.sha256) · [更新履歴](https://github.com/mezon-web/WRCX-Releases/releases)
+**[Windows x64版をダウンロード（v0.2.8・7z）](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.8/WRCX-0.2.8-Windows-x64.7z)** · [SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.8/WRCX-0.2.8-Windows-x64.7z.sha256) · [更新履歴](https://github.com/mezon-web/WRCX-Releases/releases)
 
-![ミズノセでスタート直後に並ぶ4台のVesper R4](images/v0.2.7/mizunose-rx.jpg)
+![林道に停まるVesper R4とWRCXのタイトル画面](images/v0.2.8/title.jpg)
+
+**v0.2.8** では、グラベルで大きく横滑りしたときに砂利を押しのける抵抗が加わります。林道の木立やコース沿いの風景、車体と運転席、走行中の表示も更新しました。[今回の変更点](https://github.com/mezon-web/WRCX-Releases/releases/tag/v0.2.8)
 
 ## 出走
 
@@ -22,23 +24,29 @@
 
 ![道幅を色で表した3ステージのコース図](images/stages.webp)
 
-平地の路肩は林床や草地へ緩やかにつながります。新レイアウトのベストと区間タイムは初走行から計測します。v0.1.0の記録と操作設定はセーブ内に保管されます。
+通常ラリーの標準HUDでは、左下の地図に現在地から約280 m先までの道と残りの距離が表示されます。白はこれから走る道、水色は凍結区間、灰色は通過済みの道です。
 
 ## ラリークロスとリプレイ
 
 ステージ選択で最初のコースから左に1回で **RX2 ミズノセ**、2回で **RX1 ヴァルカマ** を選べます。ミズノセでは採石場を駆け上がり、高速の舗装路から下りのグラベルへ。赤い斜線が3本から1本に減る看板がブレーキの目印です。ライバルの強さは「標準」「上級」「最強」の3段階で、初期設定は「上級」です。
 
+![ミズノセでスタートを待つ4台のVesper R4](images/v0.2.8/mizunose-rx.jpg)
+
 全5コースで、ポーズメニューまたは結果画面の「リプレイを見る」から走りを振り返れます。ポーズ中は直近15秒、結果画面ではスタートから再生します。Cキーでカメラを切り替え、Hキーで速度やペダル操作を確認できます。RXではQ / Eキーでライバルにも注目できます。
 
-![白夜の湖畔のリプレイで速度とステアリング、ペダル操作を確認](images/v0.2.7/telemetry.jpg)
+| 走行序盤の操作と速度 | 終盤の泥はね |
+| --- | --- |
+| [![白夜の湖畔で速度とステアリング、ペダル操作を確認](images/v0.2.8/telemetry.jpg)](images/v0.2.8/telemetry.jpg) | [![グラベルを走り、車体の下部に泥が付いたVesper R4](images/v0.2.8/weathering.jpg)](images/v0.2.8/weathering.jpg) |
 
 ## 走行画面
 
-以下の3枚はv0.2.4の通常ラリーステージです。
+v0.2.8の通常ラリー3ステージです。画像を選ぶと拡大できます。
 
 | 白夜の湖畔 | 雨上がりの杉峠 | 残雪のコル |
 | --- | --- | --- |
-| [![湖畔のグラベルを走るVesper R4](images/v0.2.4/valkama-lakes.jpg)](images/v0.2.4/valkama-lakes.jpg) | [![杉峠のウェット舗装を走るVesper R4](images/v0.2.4/mizunose-pass.jpg)](images/v0.2.4/mizunose-pass.jpg) | [![コルの山道を走るVesper R4](images/v0.2.4/col-des-aiguilles.jpg)](images/v0.2.4/col-des-aiguilles.jpg) |
+| [![湖畔のグラベルを走るVesper R4](images/v0.2.8/valkama-lakes.jpg)](images/v0.2.8/valkama-lakes.jpg) | [![杉峠のウェット舗装を走るVesper R4](images/v0.2.8/mizunose-pass.jpg)](images/v0.2.8/mizunose-pass.jpg) | [![コルの山道を走るVesper R4](images/v0.2.8/col-des-aiguilles.jpg)](images/v0.2.8/col-des-aiguilles.jpg) |
+
+砂利や路肩を走ると、車体の下部やフェンダーの後ろに泥や雪が付きます。リプレイを巻き戻すと汚れもその時点に戻ります。軽量・超軽量の画質設定や遠くの車では、この描画を省きます。
 
 ## 操作
 
