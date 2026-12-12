@@ -161,7 +161,7 @@
 
 - BGMと効果音の音量、日本語ペースノート音声のオン・オフを変更できます。
 - 走行ログの自動保存は初期設定でオフです。オンにすると最大5ファイル、合計30 MBまで保存します。オフでもリワインドとリプレイを使えます。
-- 設定と自己ベストは自動保存されます。[v0.2.9](https://github.com/mezon-web/WRCX-Releases/releases/tag/v0.2.9) からゲーム名が「Wild Rally R」に変わりました。旧版「WRCX」のセーブデータもそのまま使えます。
+- 設定と自己ベストは自動保存されます。[v0.2.9](https://github.com/mezon-web/WRCX-Releases/releases/tag/v0.2.9) からゲーム名が「Wild Rally R」に変わりました。旧版のセーブデータもそのまま使えます。
 
 </details>
 
