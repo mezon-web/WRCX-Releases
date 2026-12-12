@@ -1,11 +1,11 @@
 # Asset credits
 
-WRCX is developed and published by Mezon-R. © 2026 Mezon-R.
+Wild Rally R is developed and published by Mezon-R. © 2026 Mezon-R.
 Created by Mezon-R
 
-WRCX uses original Vesper R4 geometry and livery, bridge and building models, course layouts and vehicle sound synthesis. The covered Valkama grandstand and four meadow plant models were built in Blender for WRCX. The wordmark, timing gantries, venue graphics, menu icons, racing numerals, rev strip and pace-note pictograms were drawn for the game. Spectators, service shelters, timing equipment, racing kerbs, bridge paint and the spray patterns on the bodywork are original procedural work. UI captions use Windows system fonts. Japanese pace notes are included as recorded assets.
+Wild Rally R uses original Vesper R4 geometry and livery, bridge and building models, course layouts and vehicle sound synthesis. The covered Valkama grandstand and four meadow plant models were built in Blender for Wild Rally R. The wordmark, timing gantries, venue graphics, menu icons, racing numerals, rev strip and pace-note pictograms were drawn for the game. Spectators, service shelters, timing equipment, racing kerbs, bridge paint and the spray patterns on the bodywork are original procedural work. UI captions use Windows system fonts. Japanese pace notes are included as recorded assets.
 
-The five instrumental score cues were generated locally for WRCX with ComfyUI and ACE-Step 1.5 Turbo, then edited into loops and mastered for the game. [ACE-Step project](https://github.com/ACE-Music/ACE-Step-1.5)
+The five instrumental tracks *First Light*, *Birchline*, *Rain on the Apex*, *Above the Snowline* and *Parc Fermé* were generated locally with ComfyUI and ACE-Step 1.5 Turbo AIO, then edited into loops and mastered for Wild Rally R. [ACE-Step project](https://github.com/ACE-Music/ACE-Step-1.5)
 
 Poly Haven provides the following CC0 photographic materials and skies. Embedded copies are included in the Unity resources and Windows player. [Poly Haven asset licence](https://polyhaven.com/license)
 
@@ -26,7 +26,13 @@ Two [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) recordings fro
 - [WRX - Exhaust sounds](https://freesound.org/people/ulose2piranha/sounds/273334/) by ulose2piranha — exhaust textures during a throttle opening and the subsequent deceleration.
 - [Honda Engine Start and Rev.wav](https://freesound.org/people/thepodcastdoctor/sounds/487553/) by thepodcastdoctor — idle and free-rev mechanical textures.
 
-Japanese co-driver calls use HTS Voice “Mei”, released by the MMDAgent Project Team. Copyright © 2009–2013 Nagoya Institute of Technology, Department of Computer Science. The short original calls were synthesized, trimmed and radio-filtered for WRCX. The resulting voice clips are provided under [Creative Commons Attribution 3.0](https://creativecommons.org/licenses/by/3.0/). The original notice is supplied in `Mei-VOICE-LICENSE.txt`.
+## Japanese co-driver
+
+**VOICEVOX:琴詠ニア**
+
+The 16 pace notes were synthesized offline using [琴詠ニア](https://voicevox.hiroshiba.jp/product/kotoyomi_nia/) in the normal speaking style. Word breaks and the long vowels in ツー and スリー were adjusted for clarity. See the [VOICEVOX terms](https://voicevox.hiroshiba.jp/term/) and [琴詠ニア voice library terms](https://commons.nicovideo.jp/works/nc315435).
+
+## Runtime
 
 Unity Player, IL2CPP and the bundled third-party components retain their respective notices.
 

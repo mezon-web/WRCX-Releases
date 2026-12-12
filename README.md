@@ -1,18 +1,18 @@
-# WRCX
+# Wild Rally R
 
 開発・発行　Mezon-R　｜　© 2026 Mezon-R
 
 白夜の湖畔、雨上がりの杉峠、残雪のアルプス。四輪駆動のラリーカー **Vesper R4** で、路面の違う3本のスペシャルステージに挑む、日本語のWindows用ラリーゲームです。ラリークロスではフィンランドと日本の2会場で、4台が3周の順位を競います。
 
-**[Windows x64版をダウンロード（v0.2.8・7z）](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.8/WRCX-0.2.8-Windows-x64.7z)** · [SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.8/WRCX-0.2.8-Windows-x64.7z.sha256) · [更新履歴](https://github.com/mezon-web/WRCX-Releases/releases)
+**[Windows x64版をダウンロード（v0.2.9・7z）](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.9/WildRallyR-0.2.9-Windows-x64.7z)** · [SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.9/WildRallyR-0.2.9-Windows-x64.7z.sha256) · [更新履歴](https://github.com/mezon-web/WRCX-Releases/releases)
 
-![林道に停まるVesper R4とWRCXのタイトル画面](images/v0.2.8/title.jpg)
+![全5コースを中継カメラで巡るWild Rally Rのタイトル画面](images/v0.2.9/title.jpg)
 
-**v0.2.8** では、グラベルで大きく横滑りしたときに砂利を押しのける抵抗が加わります。林道の木立やコース沿いの風景、車体と運転席、走行中の表示も更新しました。[今回の変更点](https://github.com/mezon-web/WRCX-Releases/releases/tag/v0.2.8)
+**v0.2.9** で「WRCX」は「Wild Rally R」に名前を変えました。コーナーを曲がりきれなかったら、**Y / Z を長押し**して最大15秒前から走り直せます。画面モードの選択も加わりました。[今回の変更点](https://github.com/mezon-web/WRCX-Releases/releases/tag/v0.2.9)
 
 ## 出走
 
-1. アーカイブをフォルダーごと展開して `WRCX.exe` を起動します。7zを開けない場合は [7-Zip](https://www.7-zip.org/) を使用してください。
+1. 7zを新しいフォルダーに展開して `WildRallyR.exe` を起動します。旧版の設定と自己ベストは引き続き使えます。7zを開けない場合は [7-Zip](https://www.7-zip.org/) を使用してください。
 2. タイトルで **A / Enter** を押し、十字キーまたは矢印キーでステージを選びます。もう一度 **A / Enter** でスタート地点へ進みます。
 3. 日本語のコ・ドライバーが次のコーナーを読み上げます。フィニッシュラインで計時が止まったあと、道なりに減速し、停車するとリザルトが開きます。
 
@@ -30,21 +30,23 @@
 
 ステージ選択で最初のコースから左に1回で **RX2 ミズノセ**、2回で **RX1 ヴァルカマ** を選べます。ミズノセでは採石場を駆け上がり、高速の舗装路から下りのグラベルへ。赤い斜線が3本から1本に減る看板がブレーキの目印です。ライバルの強さは「標準」「上級」「最強」の3段階で、初期設定は「上級」です。
 
-![ミズノセでスタートを待つ4台のVesper R4](images/v0.2.8/mizunose-rx.jpg)
+![ミズノセでスタートを待つ4台のVesper R4](images/v0.2.9/mizunose-rx.jpg)
+
+走行中に **Y / Z** を長押しして巻き戻し、離したところで左右に微調整できます。**A / Enter** で走り直し、**B / Esc** で取り消します。RXではライバルも一緒に戻ります。走り直した回は自己ベストの対象外です。
 
 全5コースで、ポーズメニューまたは結果画面の「リプレイを見る」から走りを振り返れます。ポーズ中は直近15秒、結果画面ではスタートから再生します。Cキーでカメラを切り替え、Hキーで速度やペダル操作を確認できます。RXではQ / Eキーでライバルにも注目できます。
 
-| 走行序盤の操作と速度 | 終盤の泥はね |
+| リワインドで走り直す地点を選択 | リプレイで操作と速度を確認 |
 | --- | --- |
-| [![白夜の湖畔で速度とステアリング、ペダル操作を確認](images/v0.2.8/telemetry.jpg)](images/v0.2.8/telemetry.jpg) | [![グラベルを走り、車体の下部に泥が付いたVesper R4](images/v0.2.8/weathering.jpg)](images/v0.2.8/weathering.jpg) |
+| [![リワインドの操作画面](images/v0.2.9/rewind.jpg)](images/v0.2.9/rewind.jpg) | [![白夜の湖畔で速度とステアリング、ペダル操作を確認](images/v0.2.9/telemetry.jpg)](images/v0.2.9/telemetry.jpg) |
 
 ## 走行画面
 
-v0.2.8の通常ラリー3ステージです。画像を選ぶと拡大できます。
+通常ラリー3ステージの走行画面です。画像を選ぶと拡大できます。
 
 | 白夜の湖畔 | 雨上がりの杉峠 | 残雪のコル |
 | --- | --- | --- |
-| [![湖畔のグラベルを走るVesper R4](images/v0.2.8/valkama-lakes.jpg)](images/v0.2.8/valkama-lakes.jpg) | [![杉峠のウェット舗装を走るVesper R4](images/v0.2.8/mizunose-pass.jpg)](images/v0.2.8/mizunose-pass.jpg) | [![コルの山道を走るVesper R4](images/v0.2.8/col-des-aiguilles.jpg)](images/v0.2.8/col-des-aiguilles.jpg) |
+| [![湖畔のグラベルを走るVesper R4](images/v0.2.9/valkama-lakes.jpg)](images/v0.2.9/valkama-lakes.jpg) | [![杉峠のウェット舗装を走るVesper R4](images/v0.2.9/mizunose-pass.jpg)](images/v0.2.9/mizunose-pass.jpg) | [![コルの山道を走るVesper R4](images/v0.2.9/col-des-aiguilles.jpg)](images/v0.2.9/col-des-aiguilles.jpg) |
 
 砂利や路肩を走ると、車体の下部やフェンダーの後ろに泥や雪が付きます。リプレイを巻き戻すと汚れもその時点に戻ります。軽量・超軽量の画質設定や遠くの車では、この描画を省きます。
 
@@ -55,13 +57,22 @@ v0.2.8の通常ラリー3ステージです。画像を選ぶと拡大できま�
 | ステアリング | 左スティック | A / D または ← / → |
 | アクセル・ブレーキ | RT / LT | W / S または ↑ / ↓ |
 | ハンドブレーキ | A | Space |
-| 視点切替 | Y | C |
+| 視点切替 | LB | C |
+| リワインド | Y 長押し | Z 長押し |
 | コース復帰 | X | R |
 | ポーズ | メニュー | Esc |
 
 ハンコンはタイトルで **Tab / Y → 設定 → ハンドル・ペダル** から登録します。中央・左右端と各ペダルの踏み幅を記録し、最後に入力メーターを確認して保存してください。ハンドルとペダルの入力に対応しています。フォースフィードバックは搭載していません。動作検証には仮想ハンコンを使用しています。
 
-設定でBGM・効果音の音量と日本語ペースノートのオン・オフを変更できます。各ステージの自己ベストと設定は自動で保存されます。
+ポーズメニューの最下段が「終了」です。確認画面では最初に「キャンセル」が選ばれます。
+
+## 設定
+
+タイトルやイベント選択で **Y / Tab** を押すと設定が開きます。画面モードはフルスクリーン（排他）、ボーダーレス（枠なし）、ウィンドウの3種類です。初期設定はボーダーレスです。ウィンドウでは解像度も選べます。左右で選び、**A / Enter** で適用し、確認画面でもう一度決定すると保存されます。15秒間決定しなければ元の表示に戻ります。
+
+[![画面モードとウィンドウ解像度の設定](images/v0.2.9/display.jpg)](images/v0.2.9/display.jpg)
+
+BGM・効果音の音量と日本語ペースノートのオン・オフを変更できます。走行ログの自動保存は初期設定でオフです。自己ベストと設定は自動で保存されます。
 
 画質の初期設定は「自動」です。60fpsを目安に3D映像の描画倍率や影を調整します。手動設定は通常ラリーとラリークロスで別々に選べます。
 
@@ -69,4 +80,6 @@ v0.2.8の通常ラリー3ステージです。画像を選ぶと拡大できま�
 
 Created by Mezon-R
 
-車両、コース、音楽は本作のオリジナルです。風景素材、エンジン用の録音、日本語ナビの出典・ライセンスは同梱の [ART_CREDITS.md](ART_CREDITS.md) と [Mei-VOICE-LICENSE.txt](Mei-VOICE-LICENSE.txt) を参照してください。
+日本語ナビ　VOICEVOX:琴詠ニア
+
+車両とコースは本作のために制作しました。BGMにはローカルのComfyUIとACE-Step 1.5 Turbo AIOで生成し、ゲーム用に編集した5曲を使用しています。各素材の出典やクレジットは [ART_CREDITS.md](ART_CREDITS.md) に記載しています。
