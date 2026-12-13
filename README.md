@@ -4,7 +4,7 @@
 
 四輪駆動の **Vesper R4** で全5コースに挑む、Windows用ラリーゲームです。日本語のナビを頼りに自己ベストを狙う3本のステージと、4台で競り合う2会場のラリークロスを収録しています。
 
-**[Windows x64版をダウンロード](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.11/WildRallyR-0.2.11-Windows-x64.7z)**　[遊び方](#遊び方)<br>v0.2.11 · 7z · 約148 MiB · [更新履歴](https://github.com/mezon-web/WRCX-Releases/releases) · [SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.11/WildRallyR-0.2.11-Windows-x64.7z.sha256)
+**[Windows x64版をダウンロード](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.12/WildRallyR-0.2.12-Windows-x64.7z)**　[遊び方](#遊び方)<br>v0.2.12 · 7z · 約148 MiB · [更新履歴](https://github.com/mezon-web/WRCX-Releases/releases) · [SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.12/WildRallyR-0.2.12-Windows-x64.7z.sha256)
 
 [![林道を駆ける27号車とWild Rally Rのタイトルロゴ](images/v0.2.10/title.jpg)](images/v0.2.10/title.jpg)
 
@@ -17,6 +17,10 @@
 | 運転席の視界 | 4台でスタート |
 | :---: | :---: |
 | [![運転席のフロントガラス越しに迫る杉峠の赤い橋](images/v0.2.9/cockpit-bridge.jpg)](images/v0.2.9/cockpit-bridge.jpg) | [![ミズノセでスタートの合図を待つ4台のラリーカー](images/v0.2.9/mizunose-rx.jpg)](images/v0.2.9/mizunose-rx.jpg) |
+
+| Vesper R4 のフロント | ボディと一体になったリアフェンダー |
+| :---: | :---: |
+| [![バンパーに赤い牽引ストラップを備えた27号車](images/v0.2.12/front.png)](images/v0.2.12/front.png) | [![後方から見る27号車のフェンダーとタイヤ](images/v0.2.12/rear.png)](images/v0.2.12/rear.png) |
 
 ## スペシャルステージ
 
