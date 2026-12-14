@@ -4,7 +4,7 @@
 
 四輪駆動の **Vesper R4** で全5コースに挑む、Windows用ラリーゲームです。日本語のナビを頼りに自己ベストを狙う3本のステージと、4台で競り合う2会場のラリークロスを収録しています。
 
-**[Windows x64版をダウンロード](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.12/WildRallyR-0.2.12-Windows-x64.7z)**　[遊び方](#遊び方)<br>v0.2.12 · 7z · 約148 MiB · [更新履歴](https://github.com/mezon-web/WRCX-Releases/releases) · [SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.12/WildRallyR-0.2.12-Windows-x64.7z.sha256)
+**[Windows x64版をダウンロード](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.13/WildRallyR-0.2.13-Windows-x64.7z)**　[遊び方](#遊び方)<br>v0.2.13 · 7z · 約148 MiB · [更新履歴](https://github.com/mezon-web/WRCX-Releases/releases) · [SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.13/WildRallyR-0.2.13-Windows-x64.7z.sha256)
 
 [![林道を駆ける27号車とWild Rally Rのタイトルロゴ](images/v0.2.10/title.jpg)](images/v0.2.10/title.jpg)
 
@@ -90,6 +90,8 @@
 
 **セーブの引き継ぎ**　設定・自己ベスト・走行ログを起動用EXEの隣の`UserData`に保存します。旧保存先のデータは残りますが、自動移行されず初期状態で始まります。今後の更新時は、終了後に`UserData`を新しいEXEの隣にコピーしてください。
 
+設定と自己ベストの更新時に、前回分を `UserData/WildRallyR.settings.json.bak` に残します。読み込みに失敗した場合は、元のファイルを保護するため保存を停止します。復旧方法は同梱のREADMEをご覧ください。
+
 書き込み可能な場所にフォルダーごと展開してください。展開先を削除すると `UserData` も消えるので、必要な場合は先にバックアップしてください。
 
 1. ダウンロードした7zを [7-Zip](https://www.7-zip.org/) などで書き込み可能な場所に展開し、フォルダー内の `WildRallyR.exe` を起動します。
@@ -128,6 +130,12 @@
 **コーナーをもう一度走る**<br>走行中に **Y / Z を長押し**すると、最大15秒前まで巻き戻せます。離してから左右で位置を調整し、**A / Enter** で再開、**B / Esc** で取り消します。ラリークロスではライバルも一緒に戻ります。走り直した回は自己ベストの対象外です。取り消した場合は記録に影響しません。
 
 **走りを見返す**<br>「リプレイを見る」を選ぶと、ポーズ中は現在の約15秒前から、結果画面ではスタートから再生します。ポーズ中でもスタートまでさかのぼれます。**Y / C** で空撮や沿道などの視点に切り替え、**X / H** で速度やペダル操作を確認できます。ラリークロスでは **LB・RB / Q・E** で注目する車を選べます。
+
+混戦時の自動中継では、砂煙が重なりにくい側から注目車を追います。
+
+| ヴァルカマの砂利区間 | ミズノセの接近戦 |
+| :---: | :---: |
+| [![砂煙の中を抜ける27号車](images/v0.2.13/rx1.jpg)](images/v0.2.13/rx1.jpg) | [![砂利道で競り合う3台](images/v0.2.13/rx2.jpg)](images/v0.2.13/rx2.jpg) |
 
 | 沿道カメラ | 空撮カメラ |
 | :---: | :---: |
