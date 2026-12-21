@@ -4,7 +4,11 @@
 
 四輪駆動の **Vesper R4** で全5コースに挑む、Windows用ラリーゲームです。日本語のナビを頼りに自己ベストを狙う3本のステージと、4台で競り合う2会場のラリークロスを収録しています。
 
-**[Windows x64版をダウンロード](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.13/WildRallyR-0.2.13-Windows-x64.7z)**　[遊び方](#遊び方)<br>v0.2.13 · 7z · 約148 MiB · [更新履歴](https://github.com/mezon-web/WRCX-Releases/releases) · [SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.13/WildRallyR-0.2.13-Windows-x64.7z.sha256)
+> **v0.2.13の配布ファイルを差し替えました。** 初回配布分をお持ちの方は再ダウンロードしてください。現在の7zは154,776,227バイトです。SHA-256の先頭は `eac6dd0767359818` です。
+
+**[ゲームをダウンロード](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.13/WildRallyR-0.2.13-Windows-x64.7z)**　｜　v0.2.13・Windows x64・7z・約154.8 MB
+
+[遊び方](#遊び方)　｜　[更新内容](https://github.com/mezon-web/WRCX-Releases/releases/tag/v0.2.13)　｜　[リリース一覧](https://github.com/mezon-web/WRCX-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.13/WildRallyR-0.2.13-Windows-x64.7z.sha256)
 
 [![林道を駆ける27号車とWild Rally Rのタイトルロゴ](images/v0.2.10/title.jpg)](images/v0.2.10/title.jpg)
 
@@ -88,15 +92,17 @@
 
 ## 遊び方
 
-**セーブの引き継ぎ**　設定・自己ベスト・走行ログを起動用EXEの隣の`UserData`に保存します。旧保存先のデータは残りますが、自動移行されず初期状態で始まります。今後の更新時は、終了後に`UserData`を新しいEXEの隣にコピーしてください。
-
-設定と自己ベストの更新時に、前回分を `UserData/WildRallyR.settings.json.bak` に残します。読み込みに失敗した場合は、元のファイルを保護するため保存を停止します。復旧方法は同梱のREADMEをご覧ください。
-
-書き込み可能な場所にフォルダーごと展開してください。展開先を削除すると `UserData` も消えるので、必要な場合は先にバックアップしてください。
-
 1. ダウンロードした7zを [7-Zip](https://www.7-zip.org/) などで書き込み可能な場所に展開し、フォルダー内の `WildRallyR.exe` を起動します。
 2. タイトルで **A / Enter** を押し、十字キーまたは矢印キーでイベントを選びます。最初の「白夜の湖畔」から左に1回でRX2、2回でRX1です。
 3. もう一度 **A / Enter** を押して出走します。ゴール後は道なりに減速してください。停車すると結果が表示されます。
+
+### セーブの引き継ぎ
+
+v0.2.11以降は、設定・自己ベスト・走行ログを `UserData` に保存します。ゲームを終了し、旧版の `UserData` をフォルダーごと新しい `WildRallyR.exe` の隣にコピーしてください。
+
+v0.2.10以前の保存先からは自動移行しません。元のデータは残ります。展開先を削除する前に `UserData` のバックアップを取ってください。
+
+設定と自己ベストの更新時に、前回分を `UserData/WildRallyR.settings.json.bak` に残します。読み込みに失敗した場合は、元のファイルを保護するため保存を停止します。復旧方法は同梱のREADMEをご覧ください。
 
 [![イベント選択画面で白夜の湖畔のコース図、距離、路面を確認](images/v0.2.9/event-selection.jpg)](images/v0.2.9/event-selection.jpg)
 
@@ -185,6 +191,8 @@
 
 ## クレジット
 
-Created by Mezon-R<br>開発・発行　Mezon-R　｜　© 2026 Mezon-R<br>日本語ナビ　VOICEVOX:琴詠ニア
+Created by Mezon-R<br>
+開発・発行　Mezon-R　｜　© 2026 Mezon-R<br>
+日本語ナビ　VOICEVOX:琴詠ニア
 
 車両とコースは本作のために制作しました。BGMにはローカルのComfyUIとACE-Step 1.5 Turbo AIOで生成し、ゲーム用に編集した5曲を使用しています。[素材の出典とクレジット](ART_CREDITS.md)
