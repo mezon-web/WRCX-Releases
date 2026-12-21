@@ -199,3 +199,7 @@ Created by Mezon-R<br>
 日本語ナビ　VOICEVOX:琴詠ニア
 
 車両とコースは本作のために制作しました。BGMにはローカルのComfyUIとACE-Step 1.5 Turbo AIOで生成し、ゲーム用に編集した5曲を使用しています。[素材の出典とクレジット](ART_CREDITS.md)
+
+---
+
+**[Mezon-R 総合カタログ](https://github.com/mezon-web)**　ほかのゲームやWindowsアプリを画像付きで紹介しています。
