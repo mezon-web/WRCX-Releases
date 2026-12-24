@@ -4,15 +4,15 @@
 
 四輪駆動の **Vesper R4** で全5コースに挑む、Windows用ラリーゲームです。日本語のナビを頼りに自己ベストを狙う3本のステージと、4台で競り合う2会場のラリークロスを収録しています。
 
-> **v0.2.13の配布ファイルを差し替えました。** 初回配布分をお持ちの方は再ダウンロードしてください。現在の7zは154,776,227バイトです。SHA-256の先頭は `eac6dd0767359818` です。
+**[ゲームをダウンロード](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.14/WildRallyR-0.2.14-Windows-x64.7z)**　｜　v0.2.14・Windows x64・7z・約155 MB
 
-**[ゲームをダウンロード](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.13/WildRallyR-0.2.13-Windows-x64.7z)**　｜　v0.2.13・Windows x64・7z・約154.8 MB
+<sup>[遊び方](#遊び方)　｜　[更新内容](https://github.com/mezon-web/WRCX-Releases/releases/tag/v0.2.14)　｜　[リリース一覧](https://github.com/mezon-web/WRCX-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.14/WildRallyR-0.2.14-Windows-x64.7z.sha256)</sup>
 
-<sup>[遊び方](#遊び方)　｜　[更新内容](https://github.com/mezon-web/WRCX-Releases/releases/tag/v0.2.13)　｜　[リリース一覧](https://github.com/mezon-web/WRCX-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.13/WildRallyR-0.2.13-Windows-x64.7z.sha256)</sup>
+**v0.2.14**　ガードレールを軽く擦っても、勢いを保って走り抜けられるようになりました。急なコーナーと氷上でのグリップ、ブレーキの効きも改善しました。
 
 [![林道を駆ける27号車とWild Rally Rのタイトルロゴ](images/v0.2.10/title.jpg)](images/v0.2.10/title.jpg)
 
-タイトル画面では、全5コースを走る27号車を中継カメラが追いかけます。写真を選ぶと拡大できます。
+タイトル画面では、新曲「Industrial Rock」に合わせて全5コースを走る27号車を中継カメラが追いかけます。写真を選ぶと拡大できます。
 
 | 迫る27号車 | 砂利道の攻防 |
 | :---: | :---: |

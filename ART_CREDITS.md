@@ -5,7 +5,7 @@ Created by Mezon-R
 
 Wild Rally R uses original Vesper R4 geometry and livery, bridge and building models, course layouts and vehicle sound synthesis. The covered Valkama grandstand and four meadow plant models were built in Blender for Wild Rally R. The wordmark, timing gantries, venue graphics, menu icons, racing numerals, rev strip and pace-note pictograms were drawn for the game. Spectators, service shelters, timing equipment, racing kerbs, bridge paint and the spray patterns on the bodywork are original procedural work. UI captions use Windows system fonts. Japanese pace notes are included as recorded assets.
 
-The five instrumental tracks *First Light*, *Birchline*, *Rain on the Apex*, *Above the Snowline* and *Parc Fermé* were generated locally with ComfyUI and ACE-Step 1.5 Turbo AIO, then edited into loops and mastered for Wild Rally R. [ACE-Step project](https://github.com/ACE-Music/ACE-Step-1.5)
+The five instrumental tracks *Industrial Rock*, *Birchline*, *Rain on the Apex*, *Above the Snowline* and *Parc Fermé* were generated locally with ComfyUI and ACE-Step 1.5 Turbo AIO, then edited into loops and mastered for Wild Rally R. [ACE-Step project](https://github.com/ACE-Music/ACE-Step-1.5)
 
 Poly Haven provides the following CC0 photographic materials and skies. Embedded copies are included in the Unity resources and Windows player. [Poly Haven asset licence](https://polyhaven.com/license)
 
