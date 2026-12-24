@@ -1,4 +1,4 @@
-# Wild Rally R
+# Wild Rally R　<sub><sup>[👏 Web拍手を送る](https://script.google.com/macros/s/AKfycbwu87NOfI1D063CgzvcfWmPQ9T2pOKdOXh_JVX5nop_zGRQxTA-IVnkT5i3uCxl1rCQSg/exec?app=V2lsZCBSYWxseSBS)</sup></sub>
 
 **白樺の森から、残雪のアルプスへ。**
 
@@ -8,7 +8,7 @@
 
 **[ゲームをダウンロード](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.13/WildRallyR-0.2.13-Windows-x64.7z)**　｜　v0.2.13・Windows x64・7z・約154.8 MB
 
-[遊び方](#遊び方)　｜　[更新内容](https://github.com/mezon-web/WRCX-Releases/releases/tag/v0.2.13)　｜　[リリース一覧](https://github.com/mezon-web/WRCX-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.13/WildRallyR-0.2.13-Windows-x64.7z.sha256)
+<sup>[遊び方](#遊び方)　｜　[更新内容](https://github.com/mezon-web/WRCX-Releases/releases/tag/v0.2.13)　｜　[リリース一覧](https://github.com/mezon-web/WRCX-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.13/WildRallyR-0.2.13-Windows-x64.7z.sha256)</sup>
 
 [![林道を駆ける27号車とWild Rally Rのタイトルロゴ](images/v0.2.10/title.jpg)](images/v0.2.10/title.jpg)
 
