@@ -4,15 +4,15 @@
 
 四輪駆動の **Vesper R4** で全5コースに挑む、Windows用ラリーゲームです。日本語のナビを頼りに自己ベストを狙う3本のステージと、4台で競り合う2会場のラリークロスを収録しています。
 
-**[ゲームをダウンロード](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.14/WildRallyR-0.2.14-Windows-x64.7z)**　｜　v0.2.14・Windows x64・7z・約155 MB
+**[ゲームをダウンロード](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.15/WildRallyR-0.2.15-Windows-x64.7z)**　｜　v0.2.15・Windows x64・7z・約154 MB
 
-<sup>[遊び方](#遊び方)　｜　[更新内容](https://github.com/mezon-web/WRCX-Releases/releases/tag/v0.2.14)　｜　[リリース一覧](https://github.com/mezon-web/WRCX-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.14/WildRallyR-0.2.14-Windows-x64.7z.sha256)</sup>
+<sup>[遊び方](#遊び方)　｜　[更新内容](https://github.com/mezon-web/WRCX-Releases/releases/tag/v0.2.15)　｜　[リリース一覧](https://github.com/mezon-web/WRCX-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.15/WildRallyR-0.2.15-Windows-x64.7z.sha256)</sup>
 
-**v0.2.14**　ガードレールを軽く擦っても、勢いを保って走り抜けられるようになりました。急なコーナーと氷上でのグリップ、ブレーキの効きも改善しました。
+**v0.2.15**　運転席を一新しました。ハンドルを握る両手の間にシフトランプが灯り、ドアミラーには後続車が迫ります。全5コースの風景、コーナーでの曲がりやすさ、走行曲も更新しました。
 
-[![林道を駆ける27号車とWild Rally Rのタイトルロゴ](images/v0.2.10/title.jpg)](images/v0.2.10/title.jpg)
+[![白樺の森を抜ける27号車とWild Rally Rのタイトルロゴ](images/v0.2.15/title.jpg)](images/v0.2.15/title.jpg)
 
-タイトル画面では、新曲「Industrial Rock」に合わせて全5コースを走る27号車を中継カメラが追いかけます。写真を選ぶと拡大できます。
+タイトル画面では、「Industrial Rock」に合わせて全5コースを走る27号車を中継カメラが追いかけます。写真を選ぶと拡大できます。
 
 | 迫る27号車 | 砂利道の攻防 |
 | :---: | :---: |
@@ -20,11 +20,11 @@
 
 | 運転席の視界 | 4台でスタート |
 | :---: | :---: |
-| [![運転席のフロントガラス越しに迫る杉峠の赤い橋](images/v0.2.9/cockpit-bridge.jpg)](images/v0.2.9/cockpit-bridge.jpg) | [![ミズノセでスタートの合図を待つ4台のラリーカー](images/v0.2.9/mizunose-rx.jpg)](images/v0.2.9/mizunose-rx.jpg) |
+| [![木漏れ日の中を走る運転席。グローブを着けた両手、速度とギアを示す液晶メーター、右のドアミラー](images/v0.2.15/cockpit.jpg)](images/v0.2.15/cockpit.jpg) | [![ミズノセでスタートの合図を待つ4台のラリーカー](images/v0.2.9/mizunose-rx.jpg)](images/v0.2.9/mizunose-rx.jpg) |
 
 | Vesper R4 のフロント | ボディと一体になったリアフェンダー |
 | :---: | :---: |
-| [![バンパーに赤い牽引ストラップを備えた27号車](images/v0.2.12/front.png)](images/v0.2.12/front.png) | [![後方から見る27号車のフェンダーとタイヤ](images/v0.2.12/rear.png)](images/v0.2.12/rear.png) |
+| [![赤いドアミラーと牽引ストラップを備えた27号車を斜め前から](images/v0.2.15/front.png)](images/v0.2.15/front.png) | [![後方から見る27号車のフェンダー、タイヤとリアウイング](images/v0.2.15/rear.png)](images/v0.2.15/rear.png) |
 
 ## スペシャルステージ
 
@@ -36,9 +36,9 @@
 
 白樺林の丘を越え、湖沿いの林道へ。326 mの直線の先は直角の右コーナー。出口で道幅がぐっと狭くなります。
 
-| 木漏れ日の森 | 林道の直線 |
+| 湖に浮かぶ小島 | 林道の直線 |
 | :---: | :---: |
-| [![白夜の湖畔で低い日差しが木々の間を抜ける様子](images/v0.2.9/valkama-forest.jpg)](images/v0.2.9/valkama-forest.jpg) | [![砂利の林道を加速するVesper R4と左下のコース地図](images/v0.2.9/valkama-lakes.jpg)](images/v0.2.9/valkama-lakes.jpg) |
+| [![白夜の湖畔で林道、桟橋と松の小島を上空から見渡す](images/v0.2.15/lake.jpg)](images/v0.2.15/lake.jpg) | [![白樺林を走る27号車と、左下のコース地図、次のコーナーまでの距離](images/v0.2.15/forest-run.jpg)](images/v0.2.15/forest-run.jpg) |
 
 ### SS02　雨上がりの杉峠
 
@@ -46,9 +46,9 @@
 
 幅5.6 mの赤い橋を渡った先は、左ヘアピン。濡れた路面で車の向きを変え、出口で道幅を使って加速します。
 
-| 沢に架かる橋 | 雨上がりの峠 |
+| 集落と三重塔 | 雨上がりの峠 |
 | :---: | :---: |
-| [![川岸から見上げた杉峠の赤いトラス橋とその下を流れる沢](images/v0.2.9/mizunose-bridge.jpg)](images/v0.2.9/mizunose-bridge.jpg) | [![濡れた杉峠の舗装路を駆け抜ける27号車を斜め前から捉えた場面](images/v0.2.9/mizunose-wet-road.jpg)](images/v0.2.9/mizunose-wet-road.jpg) |
+| [![道沿いの木々の間から三重塔と集落が見える杉峠](images/v0.2.15/valley.jpg)](images/v0.2.15/valley.jpg) | [![濡れた杉峠の舗装路を駆け抜ける27号車を斜め前から捉えた場面](images/v0.2.9/mizunose-wet-road.jpg)](images/v0.2.9/mizunose-wet-road.jpg) |
 
 ### SS03　残雪のコル
 
@@ -56,9 +56,9 @@
 
 山あいの集落から雪の残る峠へ。日陰の凍結区間を抜けた先は下り坂です。続けて左に曲がる区間では、二つ目のカーブに備えて速度を抑えます。
 
-| 雪の残る峠 | 横切る27号車 |
+| 凍結路とロープウェイ | 横切る27号車 |
 | :---: | :---: |
-| [![ボンネット越しに見える雪の斜面と光を反射する路面](images/v0.2.9/col-snow.jpg)](images/v0.2.9/col-snow.jpg) | [![木漏れ日の中でアルプスの山道を駆け抜ける27号車の側面](images/v0.2.9/col-valley.jpg)](images/v0.2.9/col-valley.jpg) |
+| [![凍結した峠道を横切る赤いロープウェイ](images/v0.2.15/gondola.jpg)](images/v0.2.15/gondola.jpg) | [![木漏れ日の中でアルプスの山道を駆け抜ける27号車の側面](images/v0.2.9/col-valley.jpg)](images/v0.2.9/col-valley.jpg) |
 
 3ステージのコース図です。左の丸がスタート、右の四角がフィニッシュ。線の色は道幅を表します。
 
@@ -74,9 +74,9 @@
 
 湖畔の砂利道から舗装路の切り返しへ。丘を越える前に車の向きを決めて、ホームストレートまでの加速につなげます。
 
-| 湖畔の砂利道 | 1周目の攻防 |
+| 湖畔の切り返し | 1周目の攻防 |
 | :---: | :---: |
-| [![湖を背に矢印の看板が並ぶヴァルカマのコーナー](images/v0.2.9/valkama-rx-lakeside.jpg)](images/v0.2.9/valkama-rx-lakeside.jpg) | [![舗装からグラベルに入る直前、緑のライバルと並ぶ27号車を斜め上から見た場面](images/v0.2.9/valkama-rx-slide.jpg)](images/v0.2.9/valkama-rx-slide.jpg) |
+| [![小島のある湖と、砂利から舗装に変わるヴァルカマのコーナーを空撮](images/v0.2.15/valkama-rx.jpg)](images/v0.2.15/valkama-rx.jpg) | [![舗装からグラベルに入る直前、緑のライバルと並ぶ27号車を斜め上から見た場面](images/v0.2.9/valkama-rx-slide.jpg)](images/v0.2.9/valkama-rx-slide.jpg) |
 
 ### RX2　ミズノセ・ラリークロス
 
@@ -84,9 +84,9 @@
 
 採石場を駆け上がり、右ヘアピンを抜けて高速の舗装区間へ。下りの砂利道に入る手前では、赤い斜線が3本、2本、1本と減る看板がブレーキの目印です。
 
-| 採石場の直線 | 4台の競り合い |
+| 重機の脇を抜ける砂利道 | 4台の競り合い |
 | :---: | :---: |
-| [![採石場のサイロとベルトコンベヤーの脇を通る舗装路](images/v0.2.9/mizunose-rx-quarry.jpg)](images/v0.2.9/mizunose-rx-quarry.jpg) | [![土煙を上げてミズノセのコーナーを駆け抜ける4台を沿道から見た場面](images/v0.2.9/mizunose-rx-battle.jpg)](images/v0.2.9/mizunose-rx-battle.jpg) |
+| [![黄色いショベルカーの脇を抜けるミズノセの砂利道](images/v0.2.15/mizunose-rx.jpg)](images/v0.2.15/mizunose-rx.jpg) | [![土煙を上げてミズノセのコーナーを駆け抜ける4台を沿道から見た場面](images/v0.2.9/mizunose-rx-battle.jpg)](images/v0.2.9/mizunose-rx-battle.jpg) |
 
 「設定」の **ラリークロスAI強度** で「標準」「上級」「最強」を選べます。初期設定は「上級」です。ポーズ中に変えた場合は、リトライを含む次の出走から反映されます。
 
@@ -107,7 +107,7 @@ v0.2.10以前の保存先からは自動移行しません。元のデータは�
 
 設定と自己ベストの更新時に、前回分を `UserData/WildRallyR.settings.json.bak` に残します。読み込みに失敗した場合は、元のファイルを保護するため保存を停止します。復旧方法は同梱のREADMEをご覧ください。
 
-[![イベント選択画面で白夜の湖畔のコース図、距離、路面を確認](images/v0.2.9/event-selection.jpg)](images/v0.2.9/event-selection.jpg)
+[![イベント選択画面で白夜の湖畔のコース図、距離、路面を確認](images/v0.2.15/events.jpg)](images/v0.2.15/events.jpg)
 
 ### 基本操作
 
@@ -124,7 +124,13 @@ v0.2.10以前の保存先からは自動移行しません。元のデータは�
 | コース復帰 | X | R |
 | ポーズ | メニュー | Esc |
 
-視点は追走、ボンネット、運転席の順に切り替わります。通常ラリーでは、左下の地図に約280 m先までの道が表示されます。白はこれから走る道、水色は凍結区間、灰色は通過済みの道です。
+視点は追走、ボンネット、運転席の順に切り替わります。通常ラリーの地図は約280 m先までの道を表示します。運転席では右下、ほかの視点では左下に出ます。白はこれから走る道、水色は凍結区間、灰色は通過済みの道です。
+
+運転席では、ハンドルの奥と左の補助液晶で速度やギアを確認できます。パッドやキーボードでの細かな修正は手元に滑らかに映り、逆ハンは素早く切り返します。ハンコンの動きは直接反映されます。
+
+高画質と標準ではドアミラーに後続車が映ります。16:9の画面では右側、32:9では左右のミラーが見えます。軽量と超軽量では会場の風景が映ります。自動ではその時点の画質に従います。
+
+[![32:9の運転席視点。ヴァルカマで左右のミラーに別々のライバルが映る](images/v0.2.15/mirrors.jpg)](images/v0.2.15/mirrors.jpg)
 
 ポーズメニューの最下段が「終了」です。確認画面では最初に「キャンセル」が選ばれます。
 
@@ -134,7 +140,7 @@ v0.2.10以前の保存先からは自動移行しません。元のデータは�
 
 | リワインド | リプレイ |
 | :---: | :---: |
-| [![ラリークロスの4台を巻き戻して再開位置を選ぶ画面](images/v0.2.9/rewind.jpg)](images/v0.2.9/rewind.jpg) | [![リプレイに速度、ギア、ステアリングとペダルの入力を重ねた画面](images/v0.2.9/telemetry.jpg)](images/v0.2.9/telemetry.jpg) |
+| [![ラリークロスの4台を巻き戻して再開位置を選ぶ画面](images/v0.2.15/rewind.jpg)](images/v0.2.15/rewind.jpg) | [![リプレイに速度、ギア、ステアリングとペダルの入力を重ねた画面](images/v0.2.15/telemetry.jpg)](images/v0.2.15/telemetry.jpg) |
 
 **コーナーをもう一度走る**<br>走行中に **Y / Z を長押し**すると、最大15秒前まで巻き戻せます。離してから左右で位置を調整し、**A / Enter** で再開、**B / Esc** で取り消します。ラリークロスではライバルも一緒に戻ります。走り直した回は自己ベストの対象外です。取り消した場合は記録に影響しません。
 
@@ -156,7 +162,7 @@ v0.2.10以前の保存先からは自動移行しません。元のデータは�
 
 先頭の「旋回アシスト」は初期設定で **OFF** です。パッドやキーボードでリアの滑り出しを穏やかにしたいときは **ON** にしてください。2番目の「ラリークロスAI強度」は初期設定で **上級** です。
 
-[![設定画面の先頭に並ぶ旋回アシストとラリークロスAI強度](images/v0.2.13/settings.jpg)](images/v0.2.13/settings.jpg)
+[![設定画面の先頭に並ぶ旋回アシストとラリークロスAI強度](images/v0.2.15/settings.jpg)](images/v0.2.15/settings.jpg)
 
 <details>
 <summary>画質と自動調整</summary>
@@ -198,7 +204,7 @@ Created by Mezon-R<br>
 開発・発行　Mezon-R　｜　© 2026 Mezon-R<br>
 日本語ナビ　VOICEVOX:琴詠ニア
 
-車両とコースは本作のために制作しました。BGMにはローカルのComfyUIとACE-Step 1.5 Turbo AIOで生成し、ゲーム用に編集した5曲を使用しています。[素材の出典とクレジット](ART_CREDITS.md)
+車両とコースは本作のために制作しました。走行曲3曲はSoundプラグインで、タイトルとリザルトの2曲はComfyUIとACE-Step 1.5 Turbo AIOで生成し、ゲーム用に編集しています。[素材の出典とクレジット](ART_CREDITS.md)
 
 ---
 
