@@ -4,11 +4,11 @@
 
 四輪駆動の **Vesper R4** で全5コースに挑む、Windows用ラリーゲームです。日本語のナビを頼りに自己ベストを狙う3本のステージと、4台で競り合う2会場のラリークロスを収録しています。
 
-**[ゲームをダウンロード](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.15/WildRallyR-0.2.15-Windows-x64.7z)**　｜　v0.2.15・Windows x64・7z・約154 MB
+**[ゲームをダウンロード](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.16/WildRallyR-0.2.16-Windows-x64.7z)**　｜　v0.2.16・Windows x64・7z・約154 MB
 
-<sup>[遊び方](#遊び方)　｜　[更新内容](https://github.com/mezon-web/WRCX-Releases/releases/tag/v0.2.15)　｜　[リリース一覧](https://github.com/mezon-web/WRCX-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.15/WildRallyR-0.2.15-Windows-x64.7z.sha256)</sup>
+<sup>[遊び方](#遊び方)　｜　[更新内容](https://github.com/mezon-web/WRCX-Releases/releases/tag/v0.2.16)　｜　[リリース一覧](https://github.com/mezon-web/WRCX-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.16/WildRallyR-0.2.16-Windows-x64.7z.sha256)</sup>
 
-**v0.2.15**　運転席を一新しました。ハンドルを握る両手の間にシフトランプが灯り、ドアミラーには後続車が迫ります。全5コースの風景、コーナーでの曲がりやすさ、走行曲も更新しました。
+**v0.2.16**　ガードレールや壁に車の前後がめり込む現象を修正しました。「残雪のコル」では凍結区間を直線と緩いカーブに絞り、コ・ドライバーの案内を「この先、アイスに注意」に変更しました。
 
 [![白樺の森を抜ける27号車とWild Rally Rのタイトルロゴ](images/v0.2.15/title.jpg)](images/v0.2.15/title.jpg)
 
@@ -54,7 +54,7 @@
 
 **モナコ · 4.00 km · 舗装・凍結**
 
-山あいの集落から雪の残る峠へ。日陰の凍結区間を抜けた先は下り坂です。続けて左に曲がる区間では、二つ目のカーブに備えて速度を抑えます。
+山あいの集落から雪の残る峠へ。直線や緩いカーブに凍結区間があります。続けて左に曲がる区間では、二つ目のカーブに備えて速度を抑えます。
 
 | 凍結路とロープウェイ | 横切る27号車 |
 | :---: | :---: |
