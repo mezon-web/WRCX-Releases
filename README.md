@@ -4,11 +4,11 @@
 
 四輪駆動の **Vesper R4** で全5コースに挑む、Windows用ラリーゲームです。日本語のナビを頼りに自己ベストを狙う3本のステージと、4台で競り合う2会場のラリークロスを収録しています。
 
-**[ゲームをダウンロード](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.17/WildRallyR-0.2.17-Windows-x64.7z)**　｜　v0.2.17・Windows x64・7z・約154 MB
+**[ゲームをダウンロード](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.18/WildRallyR-0.2.18-Windows-x64.7z)**　｜　v0.2.18・Windows x64・7z・約109 MB
 
-<sup>[遊び方](#遊び方)　｜　[更新内容](https://github.com/mezon-web/WRCX-Releases/releases/tag/v0.2.17)　｜　[リリース一覧](https://github.com/mezon-web/WRCX-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.17/WildRallyR-0.2.17-Windows-x64.7z.sha256)</sup>
+<sup>[遊び方](#遊び方)　｜　[更新内容](https://github.com/mezon-web/WRCX-Releases/releases/tag/v0.2.18)　｜　[リリース一覧](https://github.com/mezon-web/WRCX-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.18/WildRallyR-0.2.18-Windows-x64.7z.sha256)</sup>
 
-**v0.2.17**　走行中は **B / V** を押している間だけ後方を確認できます。パッドのポーズはスタートボタンにまとめました。走行操作のキー設定を追加し、ラリークロスのAI強度は新しい「標準」を含む4段階になりました。
+**v0.2.18**　配布ファイルを約29%小さくし、走行中のメモリ使用量を抑えました。ほかのアプリを使っている間は、タイトルやポーズ画面の描画回数も抑えます。
 
 [![白樺の森を抜ける27号車とWild Rally Rのタイトルロゴ](images/v0.2.15/title.jpg)](images/v0.2.15/title.jpg)
 
