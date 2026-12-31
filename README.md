@@ -8,7 +8,7 @@
 
 <sup>[遊び方](#遊び方)　｜　[更新内容](https://github.com/mezon-web/WRCX-Releases/releases/tag/v0.2.19)　｜　[リリース一覧](https://github.com/mezon-web/WRCX-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.19/WildRallyR-0.2.19-Windows-x64.7z.sha256)</sup>
 
-**v0.2.19**　27号車に10種類のカラーリングを追加しました。イベント選択で **X / P** を押すと、出走前に色や柄を見比べられます。メーターとタイム表示を一新し、走行中にBGMが聴き取りやすいようエンジン音とのバランスを調整しました。
+**v0.2.19**　27号車のカラーリングは全10種類。イベント選択で **X / P** を押すと、出走前に色や柄を見比べられます。メーターとタイム表示を一新し、走行中にBGMが聴き取りやすいようエンジン音とのバランスを調整しました。
 
 [![白樺の森を抜ける27号車とWild Rally Rのタイトルロゴ](images/v0.2.19/title.jpg)](images/v0.2.19/title.jpg)
 
