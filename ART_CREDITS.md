@@ -1,6 +1,6 @@
 # Asset credits
 
-Wild Rally R is developed and published by Mezon-R. © 2026 Mezon-R.
+Wild Rally R is developed and published by Mezon-R. © 2026–2027 Mezon-R.
 Created by Mezon-R
 
 Wild Rally R uses original Vesper R4 geometry and livery, bridge and building models, course layouts and vehicle sound synthesis. The covered Valkama grandstand and four meadow plant models were built in Blender for Wild Rally R. The wordmark, timing gantries, venue graphics, menu icons, racing numerals, rev strip and pace-note pictograms were drawn for the game. Spectators, service shelters, timing equipment, racing kerbs, bridge paint and the spray patterns on the bodywork are original procedural work. UI captions use Windows system fonts. Japanese pace notes are included as recorded assets.

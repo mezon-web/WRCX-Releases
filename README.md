@@ -4,15 +4,19 @@
 
 四輪駆動の **Vesper R4** で全5コースに挑む、Windows用ラリーゲームです。日本語のナビを頼りに自己ベストを狙う3本のステージと、4台で競り合う2会場のラリークロスを収録しています。
 
-**[ゲームをダウンロード](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.18/WildRallyR-0.2.18-Windows-x64.7z)**　｜　v0.2.18・Windows x64・7z・約109 MB
+**[ゲームをダウンロード](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.19/WildRallyR-0.2.19-Windows-x64.7z)**　｜　v0.2.19・Windows x64・7z・約136 MB
 
-<sup>[遊び方](#遊び方)　｜　[更新内容](https://github.com/mezon-web/WRCX-Releases/releases/tag/v0.2.18)　｜　[リリース一覧](https://github.com/mezon-web/WRCX-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.18/WildRallyR-0.2.18-Windows-x64.7z.sha256)</sup>
+<sup>[遊び方](#遊び方)　｜　[更新内容](https://github.com/mezon-web/WRCX-Releases/releases/tag/v0.2.19)　｜　[リリース一覧](https://github.com/mezon-web/WRCX-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.19/WildRallyR-0.2.19-Windows-x64.7z.sha256)</sup>
 
-**v0.2.18**　配布ファイルを約29%小さくし、走行中のメモリ使用量を抑えました。ほかのアプリを使っている間は、タイトルやポーズ画面の描画回数も抑えます。
+**v0.2.19**　27号車に10種類のカラーリングを追加しました。イベント選択で **X / P** を押すと、出走前に色や柄を見比べられます。メーターとタイム表示を一新し、走行中にBGMが聴き取りやすいようエンジン音とのバランスを調整しました。
 
-[![白樺の森を抜ける27号車とWild Rally Rのタイトルロゴ](images/v0.2.15/title.jpg)](images/v0.2.15/title.jpg)
+[![白樺の森を抜ける27号車とWild Rally Rのタイトルロゴ](images/v0.2.19/title.jpg)](images/v0.2.19/title.jpg)
 
-タイトル画面では、「Industrial Rock」に合わせて全5コースを走る27号車を中継カメラが追いかけます。写真を選ぶと拡大できます。
+タイトル画面では、「Industrial Rock」に合わせて全5コースを走る27号車を中継カメラが追いかけます。コースが替わるたびにボディカラーも替わり、2巡で全10種類が登場します。写真を選ぶと拡大できます。
+
+| 出走前にカラーを選択 | 4台それぞれのカラーで競うラリークロス |
+| :---: | :---: |
+| [![10種類のボディカラーをコース上で見比べる画面](images/v0.2.19/livery.jpg)](images/v0.2.19/livery.jpg) | [![色も柄も違う4台が競り合うミズノセ](images/v0.2.19/rivals.jpg)](images/v0.2.19/rivals.jpg) |
 
 | 迫る27号車 | 砂利道の攻防 |
 | :---: | :---: |
@@ -20,7 +24,7 @@
 
 | 運転席の視界 | 4台でスタート |
 | :---: | :---: |
-| [![木漏れ日の中を走る運転席。グローブを着けた両手、速度とギアを示す液晶メーター、右のドアミラー](images/v0.2.15/cockpit.jpg)](images/v0.2.15/cockpit.jpg) | [![ミズノセでスタートの合図を待つ4台のラリーカー](images/v0.2.9/mizunose-rx.jpg)](images/v0.2.9/mizunose-rx.jpg) |
+| [![ミズノセで並走するライバルが見える運転席と右のドアミラー](images/v0.2.19/cockpit.jpg)](images/v0.2.19/cockpit.jpg) | [![ミズノセでスタートの合図を待つ4台のラリーカー](images/v0.2.19/mizunose-rx.jpg)](images/v0.2.19/mizunose-rx.jpg) |
 
 | Vesper R4 のフロント | ボディと一体になったリアフェンダー |
 | :---: | :---: |
@@ -38,7 +42,7 @@
 
 | 湖に浮かぶ小島 | 林道の直線 |
 | :---: | :---: |
-| [![白夜の湖畔で林道、桟橋と松の小島を上空から見渡す](images/v0.2.15/lake.jpg)](images/v0.2.15/lake.jpg) | [![白樺林を走る27号車と、左下のコース地図、次のコーナーまでの距離](images/v0.2.15/forest-run.jpg)](images/v0.2.15/forest-run.jpg) |
+| [![白夜の湖畔で林道、桟橋と松の小島を上空から見渡す](images/v0.2.15/lake.jpg)](images/v0.2.15/lake.jpg) | [![湖畔を走る27号車と、新しい回転計、速度表示、ペースノート](images/v0.2.19/forest-run.jpg)](images/v0.2.19/forest-run.jpg) |
 
 ### SS02　雨上がりの杉峠
 
@@ -97,7 +101,8 @@
 ## 遊び方
 
 1. タイトルで **A / Enter** を押し、十字キーまたは矢印キーでイベントを選びます。最初の「白夜の湖畔」から左に1回でRX2、2回でRX1です。
-2. もう一度 **A / Enter** を押して出走します。ゴール後は道なりに減速してください。停車すると結果が表示されます。
+2. ボディカラーを替えるには **X / P** を押します。上下・左右で10種類のカラーを見比べ、**A / Enter** で決定、**B / Esc** で取り消します。選んだカラーは全コース共通で、次回の起動後も使えます。
+3. イベント選択で **A / Enter** を押して出走します。ゴール後は道なりに減速してください。停車すると結果が表示されます。
 
 ### セーブの引き継ぎ
 
@@ -107,7 +112,7 @@ v0.2.10以前の保存先からは自動移行しません。元のデータは�
 
 設定と自己ベストの更新時に、前回分を `UserData/WildRallyR.settings.json.bak` に残します。読み込みに失敗した場合は、元のファイルを保護するため保存を停止します。復旧方法は同梱のREADMEをご覧ください。
 
-[![イベント選択画面で白夜の湖畔のコース図、距離、路面を確認](images/v0.2.15/events.jpg)](images/v0.2.15/events.jpg)
+[![イベント選択画面の白夜の湖畔とボディカラーの操作案内](images/v0.2.19/events.jpg)](images/v0.2.19/events.jpg)
 
 ### 基本操作
 
@@ -139,7 +144,7 @@ v0.2.10以前の保存先からは自動移行しません。元のデータは�
 
 [![32:9の運転席視点。ヴァルカマで左右のミラーに別々のライバルが映る](images/v0.2.15/mirrors.jpg)](images/v0.2.15/mirrors.jpg)
 
-ポーズメニューの最下段が「終了」です。確認画面では最初に「キャンセル」が選ばれます。
+ポーズメニューの最下段が「終了」です。確認画面では最初に下段の「キャンセル」が選ばれます。終了するときは上段の「ゲームを終了」を選んでください。
 
 ## リワインドとリプレイ
 
@@ -147,7 +152,7 @@ v0.2.10以前の保存先からは自動移行しません。元のデータは�
 
 | リワインド | リプレイ |
 | :---: | :---: |
-| [![ラリークロスの4台を巻き戻して再開位置を選ぶ画面](images/v0.2.15/rewind.jpg)](images/v0.2.15/rewind.jpg) | [![リプレイに速度、ギア、ステアリングとペダルの入力を重ねた画面](images/v0.2.15/telemetry.jpg)](images/v0.2.15/telemetry.jpg) |
+| [![ラリークロスの4台を巻き戻して再開位置を選ぶ画面](images/v0.2.19/rewind.jpg)](images/v0.2.19/rewind.jpg) | [![リプレイに速度、ギア、ステアリングとペダルの入力を重ねた画面](images/v0.2.19/telemetry.jpg)](images/v0.2.19/telemetry.jpg) |
 
 **コーナーをもう一度走る**<br>走行中に **Y / Z を長押し**すると、最大15秒前まで巻き戻せます。離してから左右で位置を調整し、**A / Enter** で再開、**B / Esc** で取り消します。ラリークロスではライバルも一緒に戻ります。走り直した回は自己ベストの対象外です。取り消した場合は記録に影響しません。
 
@@ -161,7 +166,7 @@ v0.2.10以前の保存先からは自動移行しません。元のデータは�
 
 | 沿道カメラ | 空撮カメラ |
 | :---: | :---: |
-| [![カーブの外から車の向きと走行ラインを見られる沿道視点のリプレイ](images/v0.2.9/replay-roadside.jpg)](images/v0.2.9/replay-roadside.jpg) | [![観客席の前で加速する4台の位置関係を上空から見渡すリプレイ](images/v0.2.9/replay-aerial.jpg)](images/v0.2.9/replay-aerial.jpg) |
+| [![土煙を上げて走る27号車を正面から捉える沿道視点のリプレイ](images/v0.2.19/replay-roadside.jpg)](images/v0.2.19/replay-roadside.jpg) | [![観客席の前で加速する4台の位置関係を上空から見渡すリプレイ](images/v0.2.9/replay-aerial.jpg)](images/v0.2.9/replay-aerial.jpg) |
 
 ## 各種設定
 
@@ -169,7 +174,7 @@ v0.2.10以前の保存先からは自動移行しません。元のデータは�
 
 先頭の「旋回アシスト」は初期設定で **OFF** です。パッドやキーボードでリアの滑り出しを穏やかにしたいときは **ON** にしてください。2番目の「ラリークロスAI強度」は初期設定で **標準** です。
 
-[![設定画面の先頭に並ぶ旋回アシストとラリークロスAI強度](images/v0.2.15/settings.jpg)](images/v0.2.15/settings.jpg)
+[![設定画面の先頭に並ぶ旋回アシストとラリークロスAI強度](images/v0.2.19/settings.jpg)](images/v0.2.19/settings.jpg)
 
 <details>
 <summary>画質と自動調整</summary>
@@ -199,7 +204,7 @@ v0.2.10以前の保存先からは自動移行しません。元のデータは�
 <details>
 <summary>音声・走行ログ・セーブデータ</summary>
 
-- BGMと効果音の音量、日本語ペースノート音声のオン・オフを変更できます。
+- BGMと効果音の音量、日本語ペースノート音声のオン・オフを変更できます。どちらかの音量を選んで **X / R** を押すと、BGMは55%、効果音は85%の初期値に戻ります。
 - 走行ログの自動保存は初期設定でオフです。オンにすると最大5ファイル、合計30 MBまで保存します。オフでもリワインドとリプレイを使えます。
 - [v0.2.11](https://github.com/mezon-web/WRCX-Releases/releases/tag/v0.2.11) から、設定・自己ベスト・自動画質の履歴は `UserData` 内のJSONファイルに保存します。同じゲームフォルダーを使う人とはセーブを共有します。
 
@@ -208,7 +213,7 @@ v0.2.10以前の保存先からは自動移行しません。元のデータは�
 ## クレジット
 
 Created by Mezon-R<br>
-開発・発行　Mezon-R　｜　© 2026 Mezon-R<br>
+開発・発行　Mezon-R　｜　© 2026–2027 Mezon-R<br>
 日本語ナビ　VOICEVOX:琴詠ニア
 
 車両とコースは本作のために制作しました。走行曲3曲はSoundプラグインで、タイトルとリザルトの2曲はComfyUIとACE-Step 1.5 Turbo AIOで生成し、ゲーム用に編集しています。[素材の出典とクレジット](ART_CREDITS.md)
