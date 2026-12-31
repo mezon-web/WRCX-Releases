@@ -4,11 +4,11 @@
 
 四輪駆動の **Vesper R4** で全5コースに挑む、Windows用ラリーゲームです。日本語のナビを頼りに自己ベストを狙う3本のステージと、4台で競り合う2会場のラリークロスを収録しています。
 
-**[ゲームをダウンロード](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.19/WildRallyR-0.2.19-Windows-x64.7z)**　｜　v0.2.19・Windows x64・7z・約136 MB
+**[ゲームをダウンロード](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.20/WildRallyR-0.2.20-Windows-x64.7z)**　｜　v0.2.20・Windows x64・7z・約140 MB
 
-<sup>[遊び方](#遊び方)　｜　[更新内容](https://github.com/mezon-web/WRCX-Releases/releases/tag/v0.2.19)　｜　[リリース一覧](https://github.com/mezon-web/WRCX-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.19/WildRallyR-0.2.19-Windows-x64.7z.sha256)</sup>
+<sup>[遊び方](#遊び方)　｜　[更新内容](https://github.com/mezon-web/WRCX-Releases/releases/tag/v0.2.20)　｜　[リリース一覧](https://github.com/mezon-web/WRCX-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/WRCX-Releases/releases/download/v0.2.20/WildRallyR-0.2.20-Windows-x64.7z.sha256)</sup>
 
-**v0.2.19**　27号車のカラーリングは全10種類。イベント選択で **X / P** を押すと、出走前に色や柄を見比べられます。メーターとタイム表示を一新し、走行中にBGMが聴き取りやすいようエンジン音とのバランスを調整しました。
+**v0.2.20**　全5コースの走行曲を一新しました。白夜の湖畔では「Twin Sparks」が流れます。これまで湖畔と同じ曲だったラリークロスの2会場にも、それぞれ専用曲を用意しました。
 
 [![白樺の森を抜ける27号車とWild Rally Rのタイトルロゴ](images/v0.2.19/title.jpg)](images/v0.2.19/title.jpg)
 
@@ -96,21 +96,17 @@
 
 ## 起動方法
 
-ダウンロードした7zを [7-Zip](https://www.7-zip.org/) などで書き込み可能な場所に展開し、フォルダー内の `WildRallyR.exe` を起動します。
+1. Windows x64版の7zを [7-Zip](https://www.7-zip.org/) などで、書き込み可能な新しいフォルダーに展開します。
+2. **旧版から引き継ぐ場合**は、ゲームを終了し、旧版の `UserData` フォルダーを新しい `WildRallyR.exe` の隣にコピーします。v0.2.11以降の設定・自己ベスト・走行ログを引き継げます。v0.2.10以前の保存先からは自動移行しません。
+3. 展開したフォルダーの `WildRallyR.exe` を起動します。
+
+旧版を削除する前に、記録が引き継がれたことを確認し、`UserData` をバックアップしてください。設定と自己ベストの読み込みに失敗した場合は保存を停止します。前回分の `UserData/WildRallyR.settings.json.bak` から復旧する手順は同梱のREADMEをご覧ください。
 
 ## 遊び方
 
 1. タイトルで **A / Enter** を押し、十字キーまたは矢印キーでイベントを選びます。最初の「白夜の湖畔」から左に1回でRX2、2回でRX1です。
 2. ボディカラーを替えるには **X / P** を押します。上下・左右で10種類のカラーを見比べ、**A / Enter** で決定、**B / Esc** で取り消します。選んだカラーは全コース共通で、次回の起動後も使えます。
 3. イベント選択で **A / Enter** を押して出走します。ゴール後は道なりに減速してください。停車すると結果が表示されます。
-
-### セーブの引き継ぎ
-
-v0.2.11以降は、設定・自己ベスト・走行ログを `UserData` に保存します。ゲームを終了し、旧版の `UserData` をフォルダーごと新しい `WildRallyR.exe` の隣にコピーしてください。
-
-v0.2.10以前の保存先からは自動移行しません。元のデータは残ります。展開先を削除する前に `UserData` のバックアップを取ってください。
-
-設定と自己ベストの更新時に、前回分を `UserData/WildRallyR.settings.json.bak` に残します。読み込みに失敗した場合は、元のファイルを保護するため保存を停止します。復旧方法は同梱のREADMEをご覧ください。
 
 [![イベント選択画面の白夜の湖畔とボディカラーの操作案内](images/v0.2.19/events.jpg)](images/v0.2.19/events.jpg)
 
@@ -216,7 +212,7 @@ Created by Mezon-R<br>
 開発・発行　Mezon-R　｜　© 2026–2027 Mezon-R<br>
 日本語ナビ　VOICEVOX:琴詠ニア
 
-車両とコースは本作のために制作しました。走行曲3曲はSoundプラグインで、タイトルとリザルトの2曲はComfyUIとACE-Step 1.5 Turbo AIOで生成し、ゲーム用に編集しています。[素材の出典とクレジット](ART_CREDITS.md)
+車両とコースは本作のために制作しました。音楽はComfyUIで制作し、ゲーム用に編集しています。全5コースの走行曲にはACE-Step 1.5 XL SFT、タイトルとリザルトにはACE-Step 1.5 Turbo AIOを使用しました。[素材の出典とクレジット](ART_CREDITS.md)
 
 ---
 
